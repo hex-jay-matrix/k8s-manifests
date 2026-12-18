@@ -1,0 +1,8 @@
+# hex-jay-matrix/k8s-manifests
+__pycache__/
+.venv/
+*.pyc
+dist/
+*.swp
+.cache/
+*.bak
